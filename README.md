@@ -79,8 +79,11 @@ Open your browser at:
 http://localhost:8501
 
 ## 📸 Screenshots
+## 📸 Screenshots
 
-Screenshots of the F1 NEXUS dashboard and its modules will be added here.
+### Home Dashboard
+
+![F1 NEXUS Home Dashboard](screenshots/home_dashboard.png)
 
 ## 📊 Data Source
 
