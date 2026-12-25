@@ -79,11 +79,10 @@ Open your browser at:
 http://localhost:8501
 
 ## 📸 Screenshots
-## 📸 Screenshots
 
 ### Home Dashboard
 
-![F1 NEXUS Home Dashboard](screenshots/home_dashboard.png)
+![F1 NEXUS Home Dashboard](home_dashboard.png)
 
 ## 📊 Data Source
 
